@@ -4,7 +4,10 @@ import cv2
 import numpy as np
 import pandas as pd
 from skimage.feature import graycomatrix, graycoprops, local_binary_pattern, hog
-import segmentasi
+try:
+    from src import segmentasi
+except ImportError:
+    import segmentasi
 
 
 def kontur_utama(mask):

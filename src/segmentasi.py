@@ -4,8 +4,12 @@ import cv2
 import numpy as np
 from skimage.feature import peak_local_max
 from skimage.segmentation import watershed
-import bercak
-from utils_tepi import bercak_awal
+try:
+    from src import bercak
+    from src.utils_tepi import bercak_awal
+except ImportError:
+    import bercak
+    from utils_tepi import bercak_awal
 
 PARAM_SEG = {
     "se_buka_daun": 7,      # opening mask daun: buang bintik latar

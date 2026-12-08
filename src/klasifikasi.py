@@ -9,9 +9,13 @@ import joblib
 import numpy as np
 import pandas as pd
 from sklearn.model_selection import train_test_split
-from praproses import praproses
-import fitur
-import segmentasi
+try:
+    from src.praproses import praproses
+    from src import fitur, segmentasi
+except ImportError:
+    from praproses import praproses
+    import fitur
+    import segmentasi
 
 KELAS = ["sehat", "ringan", "berat"]
 FITUR_TERPILIH = ["persen_bercak", "jumlah_bercak", "persen_kuning", "rerata_luas_bercak", "simpang_H", "simpang_R"]

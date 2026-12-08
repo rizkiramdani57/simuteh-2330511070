@@ -2,7 +2,10 @@
 import json
 import cv2
 import numpy as np
-from utils_tepi import mask_daun_awal, bercak_awal
+try:
+    from src.utils_tepi import mask_daun_awal, bercak_awal
+except ImportError:
+    from utils_tepi import mask_daun_awal, bercak_awal
 
 PARAM_BERCAK = {
     "kanal": 2,            # kanal terpilih (2 = R)
