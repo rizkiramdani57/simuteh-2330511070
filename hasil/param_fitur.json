@@ -1,0 +1,47 @@
+{
+  "fitur_terpilih": [
+    "persen_bercak_p7",
+    "jumlah_bercak_p7",
+    "std_H",
+    "std_R",
+    "prop_hue_bercak",
+    "mean_H",
+    "hist_H_01",
+    "hist_H_02",
+    "hist_H_03",
+    "hist_H_04",
+    "glcm_kontras",
+    "glcm_homogenitas",
+    "lbp_9"
+  ],
+  "mu_latih": {
+    "persen_bercak_p7": 2.060733,
+    "jumlah_bercak_p7": 3.433333,
+    "std_H": 4.890051,
+    "std_R": 12.985016,
+    "prop_hue_bercak": 0.022318,
+    "mean_H": 54.152365,
+    "hist_H_01": 0.006689,
+    "hist_H_02": 0.014501,
+    "hist_H_03": 0.026244,
+    "hist_H_04": 0.596927,
+    "glcm_kontras": 0.654823,
+    "glcm_homogenitas": 0.821907,
+    "lbp_9": 0.169232
+  },
+  "std_latih": {
+    "persen_bercak_p7": 2.916993,
+    "jumlah_bercak_p7": 3.738738,
+    "std_H": 2.525228,
+    "std_R": 8.973891,
+    "prop_hue_bercak": 0.029715,
+    "mean_H": 4.25837,
+    "hist_H_01": 0.009402,
+    "hist_H_02": 0.020543,
+    "hist_H_03": 0.065365,
+    "hist_H_04": 0.350703,
+    "glcm_kontras": 0.222313,
+    "glcm_homogenitas": 0.045412,
+    "lbp_9": 0.006318
+  }
+}

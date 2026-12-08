@@ -1,0 +1,16 @@
+citra,kelas,kondisi,n_ORB,shape_ORB,waktu_ORB_ms,n_SIFT,shape_SIFT,waktu_SIFT_ms
+teh_001.png,sehat,normal,18,"(18, 32)",1507.82,43,"(43, 128)",40.7
+teh_002.png,sehat,gelap,23,"(23, 32)",3.53,124,"(124, 128)",22.46
+teh_003.png,sehat,terang,17,"(17, 32)",4.11,47,"(47, 128)",20.11
+teh_004.png,sehat,kontras_rendah,0,None,2.04,0,None,18.87
+teh_005.png,sehat,bayangan,14,"(14, 32)",3.53,93,"(93, 128)",20.19
+teh_021.png,ringan,normal,60,"(60, 32)",2.96,76,"(76, 128)",19.3
+teh_022.png,ringan,gelap,31,"(31, 32)",3.08,40,"(40, 128)",19.61
+teh_023.png,ringan,terang,56,"(56, 32)",3.41,105,"(105, 128)",22.76
+teh_024.png,ringan,kontras_rendah,1,"(1, 32)",2.67,1,"(1, 128)",18.83
+teh_025.png,ringan,bayangan,66,"(66, 32)",3.04,160,"(160, 128)",20.04
+teh_041.png,berat,normal,338,"(338, 32)",3.29,94,"(94, 128)",19.64
+teh_042.png,berat,gelap,319,"(319, 32)",3.33,134,"(134, 128)",19.43
+teh_043.png,berat,terang,378,"(378, 32)",3.3,104,"(104, 128)",19.18
+teh_044.png,berat,kontras_rendah,8,"(8, 32)",2.96,13,"(13, 128)",18.7
+teh_045.png,berat,bayangan,391,"(391, 32)",3.67,121,"(121, 128)",20.0
