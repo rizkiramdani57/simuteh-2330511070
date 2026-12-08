@@ -1,0 +1,5 @@
+Pilihan Normalisasi,Keputusan Proyek SIMUTEH,Alasan Teknis & Batas Penggunaan
+Luruskan perspektif,Opsional (foto lapangan miring),"Dataset sintetis dipotret tegak lurus sehingga tidak perlu; namun pada foto nyata pasca-UTS bila kamera miring terhadap nampan sortir, tersedia fungsi `geometri.luruskan_perspektif` dengan 4 sudut nampan."
+Samakan orientasi,Tidak wajib untuk klasifikasi P11,"13 fitur terpilih pada P9 (statistik & histogram Hue/R, GLCM rerata 4 sudut, LBP uniform, persen & jumlah bercak P7) sudah invarian terhadap rotasi daun. Fungsi `normalisasi_orientasi_daun` tetap disiapkan bila nanti menguji fitur sensitif rotasi (HOG/CNN)."
+Seragamkan ukuran,Sudah diterapkan (wajib),"Sudah berjalan otomatis di `praproses.py` (lebar tetap 640 piksel, rasio aspek terjaga) agar skala SE morfologi dan jarak minimum watershed konsisten."
+Jajarkan foto berkala,Siap pakai untuk pemantauan berkala,Diimplementasikan di `geometri.cocokkan_dan_jajarkan` (SIFT/ORB + uji rasio 0.75 + RANSAC 5 px) dengan gerbang validasi ketat: minimal 30 inlier dan rasio inlier >= 50% sebelum citra selisih dipakai.

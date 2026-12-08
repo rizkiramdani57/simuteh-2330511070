@@ -1,0 +1,55 @@
+{
+  "citra_uji": "teh_041.png (simulasi foto berkala Minggu 1 vs Minggu 2)",
+  "rasio_lowe": 0.75,
+  "ambang_ransac_px": 5.0,
+  "syarat_min_inlier": 30,
+  "syarat_min_rasio_inlier": 0.5,
+  "ORB": {
+    "n_baik": 154,
+    "n_inlier": 153,
+    "rasio_inlier": 0.9935,
+    "galat_reproyeksi_px": 0.904,
+    "valid": true,
+    "H": [
+      [
+        0.883203,
+        -0.017869,
+        28.141439
+      ],
+      [
+        -0.051675,
+        0.863728,
+        39.007929
+      ],
+      [
+        -3e-05,
+        -6e-05,
+        1.0
+      ]
+    ]
+  },
+  "SIFT": {
+    "n_baik": 57,
+    "n_inlier": 47,
+    "rasio_inlier": 0.8246,
+    "galat_reproyeksi_px": 0.165,
+    "valid": true,
+    "H": [
+      [
+        0.860954,
+        -0.041774,
+        34.536363
+      ],
+      [
+        -0.047337,
+        0.815767,
+        44.676256
+      ],
+      [
+        -2.6e-05,
+        -0.000148,
+        1.0
+      ]
+    ]
+  }
+}
